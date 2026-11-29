@@ -1,36 +1,16 @@
 {
   "notices": [
     {
-      "id": 649531,
-      "firstname": "Capt. Bill",
-      "surname": "Hanrahan",
+      "id": 649809,
+      "firstname": "Donie",
+      "surname": "Looney",
       "nee": "",
-      "createdAt": "2026-11-26T14:46:38.405Z",
-      "town": "Limerick City",
+      "createdAt": "2026-11-29T08:25:49.145Z",
+      "town": "Croagh",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649531"
-    },
-    {
-      "id": 649544,
-      "firstname": "Kennedy",
-      "surname": "O’Brien",
-      "nee": "",
-      "createdAt": "2026-11-26T15:53:35.552Z",
-      "town": "",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649544"
-    },
-    {
-      "id": 649548,
-      "firstname": "Joe",
-      "surname": "Hedderman",
-      "nee": "",
-      "createdAt": "2026-11-26T16:04:48.588Z",
-      "town": "Bruff",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649548"
+      "url": "https://rip.ie/death-notice/649809"
     }
   ],
-  "scope": "limerick",
-  "updatedAt": "2026-11-29T01:17:42.205Z"
+  "scope": "parish",
+  "updatedAt": "2026-11-29T10:25:56.137Z"
 }
