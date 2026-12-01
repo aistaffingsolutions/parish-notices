@@ -1,26 +1,6 @@
 {
   "notices": [
     {
-      "id": 649531,
-      "firstname": "Capt. Bill",
-      "surname": "Hanrahan",
-      "nee": "",
-      "createdAt": "2026-11-26T14:46:38.405Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649531"
-    },
-    {
-      "id": 649544,
-      "firstname": "Kennedy",
-      "surname": "O’Brien",
-      "nee": "",
-      "createdAt": "2026-11-26T15:53:35.552Z",
-      "town": "",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649544"
-    },
-    {
       "id": 649559,
       "firstname": "Jason",
       "surname": "Weight",
@@ -29,8 +9,28 @@
       "town": "",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/649559"
+    },
+    {
+      "id": 649676,
+      "firstname": "BETTY",
+      "surname": "MULROONEY",
+      "nee": "Kearney",
+      "createdAt": "2026-11-27T16:25:59.637Z",
+      "town": "Clareview",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/649676"
+    },
+    {
+      "id": 649679,
+      "firstname": "Thomas ( Tom )",
+      "surname": "Houlihan",
+      "nee": "",
+      "createdAt": "2026-11-27T16:38:21.306Z",
+      "town": "Foynes",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/649679"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-11-30T11:37:30.507Z"
+  "updatedAt": "2026-12-01T02:07:30.761Z"
 }

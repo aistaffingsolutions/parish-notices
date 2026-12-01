@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 649531,
-      "firstname": "Capt. Bill",
-      "surname": "Hanrahan",
-      "nee": "",
-      "createdAt": "2026-11-26T14:46:38.405Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649531"
-    },
-    {
       "id": 649767,
       "firstname": "PATRICK (PA)",
       "surname": "HASSETT",
@@ -22,5 +12,5 @@
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-11-30T11:37:30.507Z"
+  "updatedAt": "2026-12-01T02:07:30.761Z"
 }
