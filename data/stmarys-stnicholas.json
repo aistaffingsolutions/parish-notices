@@ -9,8 +9,28 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/649767"
+    },
+    {
+      "id": 650103,
+      "firstname": "Joan",
+      "surname": "BARRICK",
+      "nee": "",
+      "createdAt": "2026-12-01T17:34:05.844Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650103"
+    },
+    {
+      "id": 650111,
+      "firstname": "Sr. Mary (Mary Patrick)",
+      "surname": "Breen",
+      "nee": "",
+      "createdAt": "2026-12-01T17:53:45.095Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650111"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-01T02:07:30.761Z"
+  "updatedAt": "2026-12-01T19:19:14.433Z"
 }
