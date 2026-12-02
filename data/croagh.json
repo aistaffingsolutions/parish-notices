@@ -1,16 +1,36 @@
 {
   "notices": [
     {
-      "id": 649809,
-      "firstname": "Donie",
-      "surname": "Looney",
-      "nee": "",
-      "createdAt": "2026-11-29T08:25:49.145Z",
-      "town": "Croagh",
+      "id": 649676,
+      "firstname": "BETTY",
+      "surname": "MULROONEY",
+      "nee": "Kearney",
+      "createdAt": "2026-11-27T16:25:59.637Z",
+      "town": "Clareview",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649809"
+      "url": "https://rip.ie/death-notice/649676"
+    },
+    {
+      "id": 649687,
+      "firstname": "James Ginger",
+      "surname": "O’Brien",
+      "nee": "",
+      "createdAt": "2026-11-27T17:32:40.573Z",
+      "town": "Rathkeale",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/649687"
+    },
+    {
+      "id": 649762,
+      "firstname": "LIAM",
+      "surname": "FERRITER",
+      "nee": "",
+      "createdAt": "2026-11-28T15:12:26.690Z",
+      "town": "Ballysimon",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/649762"
     }
   ],
-  "scope": "parish",
-  "updatedAt": "2026-12-01T19:19:14.433Z"
+  "scope": "limerick",
+  "updatedAt": "2026-12-02T16:07:39.411Z"
 }

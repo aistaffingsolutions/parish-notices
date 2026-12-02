@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 649559,
-      "firstname": "Jason",
-      "surname": "Weight",
-      "nee": "",
-      "createdAt": "2026-11-26T16:45:38.370Z",
-      "town": "",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649559"
-    },
-    {
       "id": 649676,
       "firstname": "BETTY",
       "surname": "MULROONEY",
@@ -21,16 +11,26 @@
       "url": "https://rip.ie/death-notice/649676"
     },
     {
-      "id": 649679,
-      "firstname": "Thomas ( Tom )",
-      "surname": "Houlihan",
+      "id": 649687,
+      "firstname": "James Ginger",
+      "surname": "O’Brien",
       "nee": "",
-      "createdAt": "2026-11-27T16:38:21.306Z",
-      "town": "Foynes",
+      "createdAt": "2026-11-27T17:32:40.573Z",
+      "town": "Rathkeale",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649679"
+      "url": "https://rip.ie/death-notice/649687"
+    },
+    {
+      "id": 649762,
+      "firstname": "LIAM",
+      "surname": "FERRITER",
+      "nee": "",
+      "createdAt": "2026-11-28T15:12:26.690Z",
+      "town": "Ballysimon",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/649762"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-01T19:19:14.433Z"
+  "updatedAt": "2026-12-02T16:07:39.411Z"
 }
