@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 649676,
-      "firstname": "BETTY",
-      "surname": "MULROONEY",
-      "nee": "Kearney",
-      "createdAt": "2026-11-27T16:25:59.637Z",
-      "town": "Clareview",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649676"
-    },
-    {
       "id": 649687,
       "firstname": "James Ginger",
       "surname": "O’Brien",
@@ -21,16 +11,26 @@
       "url": "https://rip.ie/death-notice/649687"
     },
     {
-      "id": 649762,
-      "firstname": "LIAM",
-      "surname": "FERRITER",
+      "id": 649883,
+      "firstname": "Margaret",
+      "surname": "Dunleavy",
+      "nee": "Hanley",
+      "createdAt": "2026-11-30T11:07:10.578Z",
+      "town": "",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/649883"
+    },
+    {
+      "id": 649940,
+      "firstname": "Bridget (Breda)",
+      "surname": "SHEEHAN",
       "nee": "",
-      "createdAt": "2026-11-28T15:12:26.690Z",
+      "createdAt": "2026-11-30T16:04:20.341Z",
       "town": "Ballysimon",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/649762"
+      "url": "https://rip.ie/death-notice/649940"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-02T16:07:39.411Z"
+  "updatedAt": "2026-12-03T18:10:29.062Z"
 }
