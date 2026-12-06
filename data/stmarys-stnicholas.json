@@ -19,8 +19,18 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/650503"
+    },
+    {
+      "id": 650601,
+      "firstname": "PATRICIA (Patsy)",
+      "surname": "O’CONNOR",
+      "nee": "BUTLER",
+      "createdAt": "2026-12-06T15:09:58.610Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650601"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-06T08:53:13.295Z"
+  "updatedAt": "2026-12-06T17:53:36.110Z"
 }
