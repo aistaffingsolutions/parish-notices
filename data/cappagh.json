@@ -1,26 +1,6 @@
 {
   "notices": [
     {
-      "id": 650054,
-      "firstname": "Michael (Mucka)",
-      "surname": "QUINN",
-      "nee": "",
-      "createdAt": "2026-12-01T13:37:37.283Z",
-      "town": "Ballynanty",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650054"
-    },
-    {
-      "id": 650059,
-      "firstname": "Mary",
-      "surname": "Keating",
-      "nee": "Ryan",
-      "createdAt": "2026-12-03T11:12:45.828Z",
-      "town": "Kilmallock",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650059"
-    },
-    {
       "id": 650233,
       "firstname": "Bernie",
       "surname": "Meade",
@@ -29,8 +9,28 @@
       "town": "Kilmallock",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/650233"
+    },
+    {
+      "id": 650233,
+      "firstname": "Bernie",
+      "surname": "Meade",
+      "nee": "Shaughnessy",
+      "createdAt": "2026-12-04T10:10:39.564Z",
+      "town": "Kilcornan",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650233"
+    },
+    {
+      "id": 650389,
+      "firstname": "Brendan",
+      "surname": "KENNEDY",
+      "nee": "",
+      "createdAt": "2026-12-04T12:33:32.097Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650389"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-06T17:53:36.071Z"
+  "updatedAt": "2026-12-07T00:14:39.794Z"
 }
