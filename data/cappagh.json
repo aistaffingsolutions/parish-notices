@@ -1,36 +1,36 @@
 {
   "notices": [
     {
-      "id": 650233,
-      "firstname": "Bernie",
-      "surname": "Meade",
-      "nee": "Shaughnessy",
-      "createdAt": "2026-12-04T10:10:39.564Z",
-      "town": "Kilmallock",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650233"
-    },
-    {
-      "id": 650233,
-      "firstname": "Bernie",
-      "surname": "Meade",
-      "nee": "Shaughnessy",
-      "createdAt": "2026-12-04T10:10:39.564Z",
-      "town": "Kilcornan",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650233"
-    },
-    {
-      "id": 650389,
-      "firstname": "Brendan",
-      "surname": "KENNEDY",
+      "id": 650394,
+      "firstname": "Josh",
+      "surname": "Halvey",
       "nee": "",
-      "createdAt": "2026-12-04T12:33:32.097Z",
+      "createdAt": "2026-12-04T13:03:22.686Z",
+      "town": "Caherconlish",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650394"
+    },
+    {
+      "id": 650436,
+      "firstname": "MAUREEN",
+      "surname": "FLEMING",
+      "nee": "Mullaney",
+      "createdAt": "2026-12-04T16:55:05.135Z",
+      "town": "Garryowen",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650436"
+    },
+    {
+      "id": 650503,
+      "firstname": "Dermot",
+      "surname": "CLANCY",
+      "nee": "",
+      "createdAt": "2026-12-07T10:55:58.877Z",
       "town": "Limerick City",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650389"
+      "url": "https://rip.ie/death-notice/650503"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-07T22:53:33.199Z"
+  "updatedAt": "2026-12-08T08:12:58.752Z"
 }

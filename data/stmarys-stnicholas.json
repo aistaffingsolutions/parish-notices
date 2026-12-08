@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 650389,
-      "firstname": "Brendan",
-      "surname": "KENNEDY",
-      "nee": "",
-      "createdAt": "2026-12-04T12:33:32.097Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650389"
-    },
-    {
       "id": 650503,
       "firstname": "Dermot",
       "surname": "CLANCY",
@@ -19,18 +9,8 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/650503"
-    },
-    {
-      "id": 650601,
-      "firstname": "PATRICIA (Patsy)",
-      "surname": "O’CONNOR",
-      "nee": "BUTLER",
-      "createdAt": "2026-12-06T15:09:58.610Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650601"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-07T22:53:33.200Z"
+  "updatedAt": "2026-12-08T08:12:58.752Z"
 }
