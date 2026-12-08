@@ -9,8 +9,28 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/650503"
+    },
+    {
+      "id": 650799,
+      "firstname": "Peter",
+      "surname": "STRINGFIELD",
+      "nee": "",
+      "createdAt": "2026-12-08T12:20:24.263Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650799"
+    },
+    {
+      "id": 650825,
+      "firstname": "Noel",
+      "surname": "MCMAHON",
+      "nee": "",
+      "createdAt": "2026-12-08T13:49:26.750Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650825"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-08T08:12:58.752Z"
+  "updatedAt": "2026-12-08T20:29:11.504Z"
 }
