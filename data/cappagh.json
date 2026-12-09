@@ -1,26 +1,6 @@
 {
   "notices": [
     {
-      "id": 650394,
-      "firstname": "Josh",
-      "surname": "Halvey",
-      "nee": "",
-      "createdAt": "2026-12-04T13:03:22.686Z",
-      "town": "Caherconlish",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650394"
-    },
-    {
-      "id": 650436,
-      "firstname": "MAUREEN",
-      "surname": "FLEMING",
-      "nee": "Mullaney",
-      "createdAt": "2026-12-04T16:55:05.135Z",
-      "town": "Garryowen",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650436"
-    },
-    {
       "id": 650503,
       "firstname": "Dermot",
       "surname": "CLANCY",
@@ -29,8 +9,28 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/650503"
+    },
+    {
+      "id": 650542,
+      "firstname": "Mary",
+      "surname": "Bruen",
+      "nee": "Moynihan",
+      "createdAt": "2026-12-05T16:51:08.034Z",
+      "town": "Castletroy",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650542"
+    },
+    {
+      "id": 650542,
+      "firstname": "Mary",
+      "surname": "Bruen",
+      "nee": "Moynihan",
+      "createdAt": "2026-12-05T16:51:08.034Z",
+      "town": "Annacotty",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650542"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-08T20:29:11.504Z"
+  "updatedAt": "2026-12-09T05:48:23.412Z"
 }
