@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 650503,
-      "firstname": "Dermot",
-      "surname": "CLANCY",
-      "nee": "",
-      "createdAt": "2026-12-07T10:55:58.877Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650503"
-    },
-    {
       "id": 650799,
       "firstname": "Peter",
       "surname": "STRINGFIELD",
@@ -29,8 +19,18 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/650825"
+    },
+    {
+      "id": 650856,
+      "firstname": "Thomas",
+      "surname": "Caulfield",
+      "nee": "",
+      "createdAt": "2026-12-08T16:09:54.704Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650856"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-09T21:02:16.521Z"
+  "updatedAt": "2026-12-10T09:40:22.889Z"
 }
