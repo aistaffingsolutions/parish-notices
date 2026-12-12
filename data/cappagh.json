@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 650799,
-      "firstname": "Peter",
-      "surname": "STRINGFIELD",
-      "nee": "",
-      "createdAt": "2026-12-08T12:20:24.263Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650799"
-    },
-    {
       "id": 650825,
       "firstname": "Noel",
       "surname": "MCMAHON",
@@ -29,8 +19,18 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/650825"
+    },
+    {
+      "id": 650912,
+      "firstname": "Christina",
+      "surname": "MacMahon",
+      "nee": "MacMahon",
+      "createdAt": "2026-12-09T18:52:13.067Z",
+      "town": "Doon",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/650912"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-11T20:55:26.312Z"
+  "updatedAt": "2026-12-12T11:08:16.394Z"
 }

@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 650799,
-      "firstname": "Peter",
-      "surname": "STRINGFIELD",
-      "nee": "",
-      "createdAt": "2026-12-08T12:20:24.263Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650799"
-    },
-    {
       "id": 650825,
       "firstname": "Noel",
       "surname": "MCMAHON",
@@ -21,16 +11,26 @@
       "url": "https://rip.ie/death-notice/650825"
     },
     {
-      "id": 650856,
-      "firstname": "Thomas",
-      "surname": "Caulfield",
+      "id": 651070,
+      "firstname": "Joseph",
+      "surname": "Willis",
       "nee": "",
-      "createdAt": "2026-12-08T16:09:54.704Z",
+      "createdAt": "2026-12-10T15:25:05.644Z",
       "town": "Limerick City",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650856"
+      "url": "https://rip.ie/death-notice/651070"
+    },
+    {
+      "id": 651131,
+      "firstname": "Patrick",
+      "surname": "Hayes",
+      "nee": "",
+      "createdAt": "2026-12-11T10:01:30.651Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/651131"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-11T20:55:26.313Z"
+  "updatedAt": "2026-12-12T11:08:16.395Z"
 }
