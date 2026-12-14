@@ -11,16 +11,6 @@
       "url": "https://rip.ie/death-notice/650825"
     },
     {
-      "id": 651070,
-      "firstname": "Joseph",
-      "surname": "Willis",
-      "nee": "",
-      "createdAt": "2026-12-10T15:25:05.644Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651070"
-    },
-    {
       "id": 651131,
       "firstname": "Patrick",
       "surname": "Hayes",
@@ -29,8 +19,18 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/651131"
+    },
+    {
+      "id": 651284,
+      "firstname": "BERNADETTE (BERNIE)",
+      "surname": "CONROY",
+      "nee": "SHEERIN",
+      "createdAt": "2026-12-12T15:58:23.858Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/651284"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-13T17:46:43.805Z"
+  "updatedAt": "2026-12-14T07:56:17.630Z"
 }
