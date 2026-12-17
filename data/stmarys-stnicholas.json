@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 650825,
-      "firstname": "Noel",
-      "surname": "MCMAHON",
-      "nee": "",
-      "createdAt": "2026-12-09T11:01:35.564Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/650825"
-    },
-    {
       "id": 651688,
       "firstname": "Christopher",
       "surname": "McCORMACK",
@@ -22,5 +12,5 @@
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-16T21:45:14.487Z"
+  "updatedAt": "2026-12-17T02:26:52.546Z"
 }
