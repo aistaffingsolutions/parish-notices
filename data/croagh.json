@@ -1,26 +1,6 @@
 {
   "notices": [
     {
-      "id": 651377,
-      "firstname": "Michael",
-      "surname": "Kinsella",
-      "nee": "",
-      "createdAt": "2026-12-14T12:40:56.383Z",
-      "town": "Dooradoyle",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651377"
-    },
-    {
-      "id": 651497,
-      "firstname": "Kevin",
-      "surname": "Purtill",
-      "nee": "",
-      "createdAt": "2026-12-14T19:09:58.183Z",
-      "town": "Loughill",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651497"
-    },
-    {
       "id": 651538,
       "firstname": "Dominic",
       "surname": "GRIFFIN",
@@ -29,8 +9,28 @@
       "town": "Ballinacurra Weston",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/651538"
+    },
+    {
+      "id": 651625,
+      "firstname": "Thomas (Tom)",
+      "surname": "Lillis",
+      "nee": "",
+      "createdAt": "2026-12-15T21:19:19.742Z",
+      "town": "Meanus",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/651625"
+    },
+    {
+      "id": 651643,
+      "firstname": "William",
+      "surname": "Fennell",
+      "nee": "",
+      "createdAt": "2026-12-16T08:55:03.698Z",
+      "town": "Glin",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/651643"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-17T21:14:41.167Z"
+  "updatedAt": "2026-12-18T00:42:27.323Z"
 }
