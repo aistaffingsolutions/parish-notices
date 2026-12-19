@@ -1,36 +1,16 @@
 {
   "notices": [
     {
-      "id": 651538,
-      "firstname": "Dominic",
-      "surname": "GRIFFIN",
-      "nee": "",
-      "createdAt": "2026-12-15T13:05:50.535Z",
-      "town": "Ballinacurra Weston",
+      "id": 652019,
+      "firstname": "Eileen",
+      "surname": "O'Brien",
+      "nee": "Murphy",
+      "createdAt": "2026-12-19T11:44:16.018Z",
+      "town": "Cappagh",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651538"
-    },
-    {
-      "id": 651643,
-      "firstname": "William",
-      "surname": "Fennell",
-      "nee": "",
-      "createdAt": "2026-12-16T08:55:03.698Z",
-      "town": "Glin",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651643"
-    },
-    {
-      "id": 651684,
-      "firstname": "Joe",
-      "surname": "HURLEY",
-      "nee": "",
-      "createdAt": "2026-12-16T14:06:53.173Z",
-      "town": "Athea",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651684"
+      "url": "https://rip.ie/death-notice/652019"
     }
   ],
-  "scope": "limerick",
-  "updatedAt": "2026-12-19T07:57:17.872Z"
+  "scope": "parish",
+  "updatedAt": "2026-12-19T14:13:17.432Z"
 }
