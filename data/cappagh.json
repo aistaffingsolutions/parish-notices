@@ -11,16 +11,6 @@
       "url": "https://rip.ie/death-notice/651538"
     },
     {
-      "id": 651625,
-      "firstname": "Thomas (Tom)",
-      "surname": "Lillis",
-      "nee": "",
-      "createdAt": "2026-12-15T21:19:19.742Z",
-      "town": "Meanus",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651625"
-    },
-    {
       "id": 651643,
       "firstname": "William",
       "surname": "Fennell",
@@ -29,8 +19,18 @@
       "town": "Glin",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/651643"
+    },
+    {
+      "id": 651684,
+      "firstname": "Joe",
+      "surname": "HURLEY",
+      "nee": "",
+      "createdAt": "2026-12-16T14:06:53.173Z",
+      "town": "Athea",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/651684"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-18T22:48:58.367Z"
+  "updatedAt": "2026-12-19T02:13:20.802Z"
 }
