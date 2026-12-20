@@ -11,16 +11,6 @@
       "url": "https://rip.ie/death-notice/651538"
     },
     {
-      "id": 651643,
-      "firstname": "William",
-      "surname": "Fennell",
-      "nee": "",
-      "createdAt": "2026-12-16T08:55:03.698Z",
-      "town": "Glin",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651643"
-    },
-    {
       "id": 651684,
       "firstname": "Joe",
       "surname": "HURLEY",
@@ -29,8 +19,18 @@
       "town": "Athea",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/651684"
+    },
+    {
+      "id": 651688,
+      "firstname": "Christopher",
+      "surname": "McCORMACK",
+      "nee": "",
+      "createdAt": "2026-12-16T14:27:49.648Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/651688"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-19T22:11:09.533Z"
+  "updatedAt": "2026-12-20T00:59:23.047Z"
 }
