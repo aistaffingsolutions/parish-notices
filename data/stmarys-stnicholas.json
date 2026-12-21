@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 651688,
-      "firstname": "Christopher",
-      "surname": "McCORMACK",
-      "nee": "",
-      "createdAt": "2026-12-16T14:27:49.648Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651688"
-    },
-    {
       "id": 651759,
       "firstname": "Gerry",
       "surname": "Andrews",
@@ -29,8 +19,18 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/651960"
+    },
+    {
+      "id": 652037,
+      "firstname": "Mary-Ann",
+      "surname": "O' HALLORAN",
+      "nee": "Moran",
+      "createdAt": "2026-12-19T12:44:32.999Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/652037"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-20T22:25:17.782Z"
+  "updatedAt": "2026-12-21T02:07:26.963Z"
 }

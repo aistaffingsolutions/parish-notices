@@ -1,36 +1,36 @@
 {
   "notices": [
     {
-      "id": 651538,
-      "firstname": "Dominic",
-      "surname": "GRIFFIN",
+      "id": 651759,
+      "firstname": "Gerry",
+      "surname": "Andrews",
       "nee": "",
-      "createdAt": "2026-12-15T13:05:50.535Z",
-      "town": "Ballinacurra Weston",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651538"
-    },
-    {
-      "id": 651684,
-      "firstname": "Joe",
-      "surname": "HURLEY",
-      "nee": "",
-      "createdAt": "2026-12-16T14:06:53.173Z",
-      "town": "Athea",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651684"
-    },
-    {
-      "id": 651688,
-      "firstname": "Christopher",
-      "surname": "McCORMACK",
-      "nee": "",
-      "createdAt": "2026-12-16T14:27:49.648Z",
+      "createdAt": "2026-12-17T08:58:52.153Z",
       "town": "Limerick City",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651688"
+      "url": "https://rip.ie/death-notice/651759"
+    },
+    {
+      "id": 651769,
+      "firstname": "Helen",
+      "surname": "O'Meara",
+      "nee": "Culhane",
+      "createdAt": "2026-12-18T16:25:09.144Z",
+      "town": "Glin",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/651769"
+    },
+    {
+      "id": 651811,
+      "firstname": "Richard",
+      "surname": "O' Sullivan",
+      "nee": "",
+      "createdAt": "2026-12-17T14:30:16.871Z",
+      "town": "Glin",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/651811"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-20T22:25:17.782Z"
+  "updatedAt": "2026-12-21T02:07:26.963Z"
 }
