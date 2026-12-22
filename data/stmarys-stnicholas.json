@@ -11,16 +11,6 @@
       "url": "https://rip.ie/death-notice/651759"
     },
     {
-      "id": 651960,
-      "firstname": "Sr. GERARD",
-      "surname": "SCANLAN",
-      "nee": "",
-      "createdAt": "2026-12-18T17:11:01.349Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651960"
-    },
-    {
       "id": 652037,
       "firstname": "Mary-Ann",
       "surname": "O' HALLORAN",
@@ -29,8 +19,18 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/652037"
+    },
+    {
+      "id": 652274,
+      "firstname": "Mary",
+      "surname": "O'NEILL",
+      "nee": "Franklin",
+      "createdAt": "2026-12-21T13:09:27.358Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/652274"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-21T18:59:02.431Z"
+  "updatedAt": "2026-12-22T01:26:56.764Z"
 }
