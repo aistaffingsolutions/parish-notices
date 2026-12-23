@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 651759,
-      "firstname": "Gerry",
-      "surname": "Andrews",
-      "nee": "",
-      "createdAt": "2026-12-17T08:58:52.153Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651759"
-    },
-    {
       "id": 651933,
       "firstname": "Sharon Mary",
       "surname": "McCluskey",
@@ -21,16 +11,26 @@
       "url": "https://rip.ie/death-notice/651933"
     },
     {
-      "id": 651972,
-      "firstname": "EAMONN",
-      "surname": "AHERNE",
+      "id": 652063,
+      "firstname": "MICHAEL",
+      "surname": "CULLIGAN",
       "nee": "",
-      "createdAt": "2026-12-18T17:55:19.267Z",
-      "town": "Ballynanty",
+      "createdAt": "2026-12-19T14:45:27.628Z",
+      "town": "Caherdavin",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651972"
+      "url": "https://rip.ie/death-notice/652063"
+    },
+    {
+      "id": 652175,
+      "firstname": "James (Jimmy)",
+      "surname": "O’ CONNOR",
+      "nee": "",
+      "createdAt": "2026-12-20T15:06:31.956Z",
+      "town": "Ballingarry",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/652175"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-22T21:58:56.788Z"
+  "updatedAt": "2026-12-23T02:22:51.966Z"
 }

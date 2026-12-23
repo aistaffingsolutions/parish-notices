@@ -1,26 +1,6 @@
 {
   "notices": [
     {
-      "id": 651759,
-      "firstname": "Gerry",
-      "surname": "Andrews",
-      "nee": "",
-      "createdAt": "2026-12-17T08:58:52.153Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651759"
-    },
-    {
-      "id": 652037,
-      "firstname": "Mary-Ann",
-      "surname": "O' HALLORAN",
-      "nee": "Moran",
-      "createdAt": "2026-12-19T12:44:32.999Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/652037"
-    },
-    {
       "id": 652274,
       "firstname": "Mary",
       "surname": "O'NEILL",
@@ -29,8 +9,28 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/652274"
+    },
+    {
+      "id": 652310,
+      "firstname": "MARY GERALDINE",
+      "surname": "CLEARY",
+      "nee": "KERLEY",
+      "createdAt": "2026-12-21T15:36:01.849Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/652310"
+    },
+    {
+      "id": 652352,
+      "firstname": "Pat",
+      "surname": "Dalton",
+      "nee": "",
+      "createdAt": "2026-12-21T18:12:16.940Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/652352"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-22T21:58:56.789Z"
+  "updatedAt": "2026-12-23T02:22:51.967Z"
 }
