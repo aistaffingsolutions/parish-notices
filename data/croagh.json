@@ -1,26 +1,6 @@
 {
   "notices": [
     {
-      "id": 651933,
-      "firstname": "Sharon Mary",
-      "surname": "McCluskey",
-      "nee": "",
-      "createdAt": "2026-12-18T15:29:39.471Z",
-      "town": "",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651933"
-    },
-    {
-      "id": 652063,
-      "firstname": "MICHAEL",
-      "surname": "CULLIGAN",
-      "nee": "",
-      "createdAt": "2026-12-19T14:45:27.628Z",
-      "town": "Caherdavin",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/652063"
-    },
-    {
       "id": 652175,
       "firstname": "James (Jimmy)",
       "surname": "O’ CONNOR",
@@ -29,8 +9,28 @@
       "town": "Ballingarry",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/652175"
+    },
+    {
+      "id": 652275,
+      "firstname": "Michael",
+      "surname": "BRODERICK",
+      "nee": "",
+      "createdAt": "2026-12-21T13:11:22.423Z",
+      "town": "Mountcollins",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/652275"
+    },
+    {
+      "id": 652275,
+      "firstname": "Michael",
+      "surname": "BRODERICK",
+      "nee": "",
+      "createdAt": "2026-12-21T13:11:22.423Z",
+      "town": "Abbeyfeale",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/652275"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-23T22:58:13.407Z"
+  "updatedAt": "2026-12-24T03:16:37.792Z"
 }

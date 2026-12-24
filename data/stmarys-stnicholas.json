@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 652274,
-      "firstname": "Mary",
-      "surname": "O'NEILL",
-      "nee": "Franklin",
-      "createdAt": "2026-12-21T13:09:27.358Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/652274"
-    },
-    {
       "id": 652310,
       "firstname": "MARY GERALDINE",
       "surname": "CLEARY",
@@ -21,16 +11,26 @@
       "url": "https://rip.ie/death-notice/652310"
     },
     {
-      "id": 652352,
-      "firstname": "Pat",
-      "surname": "Dalton",
+      "id": 652506,
+      "firstname": "Graham",
+      "surname": "SIMS",
       "nee": "",
-      "createdAt": "2026-12-21T18:12:16.940Z",
+      "createdAt": "2026-12-23T15:20:48.513Z",
       "town": "Limerick City",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/652352"
+      "url": "https://rip.ie/death-notice/652506"
+    },
+    {
+      "id": 652516,
+      "firstname": "MARGARET (PEGGY)",
+      "surname": "SMYTH (SMITH)",
+      "nee": "COLBERT",
+      "createdAt": "2026-12-23T15:54:43.837Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/652516"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-23T22:58:13.407Z"
+  "updatedAt": "2026-12-24T03:16:37.792Z"
 }
