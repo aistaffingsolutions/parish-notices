@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 652310,
-      "firstname": "MARY GERALDINE",
-      "surname": "CLEARY",
-      "nee": "KERLEY",
-      "createdAt": "2026-12-21T15:36:01.849Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/652310"
-    },
-    {
       "id": 652506,
       "firstname": "Graham",
       "surname": "SIMS",
@@ -29,8 +19,18 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/652516"
+    },
+    {
+      "id": 652520,
+      "firstname": "Desmond (Des)",
+      "surname": "O'DONOGHUE",
+      "nee": "",
+      "createdAt": "2026-12-23T16:18:02.536Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/652520"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-24T22:57:05.559Z"
+  "updatedAt": "2026-12-25T03:09:07.793Z"
 }
