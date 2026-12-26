@@ -11,16 +11,6 @@
       "url": "https://rip.ie/death-notice/651538"
     },
     {
-      "id": 652175,
-      "firstname": "James (Jimmy)",
-      "surname": "O’ CONNOR",
-      "nee": "",
-      "createdAt": "2026-12-20T15:06:31.956Z",
-      "town": "Ballingarry",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/652175"
-    },
-    {
       "id": 652398,
       "firstname": "Caroline",
       "surname": "Lynch",
@@ -29,8 +19,18 @@
       "town": "Murroe",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/652398"
+    },
+    {
+      "id": 652483,
+      "firstname": "Eoin",
+      "surname": "QUILL",
+      "nee": "",
+      "createdAt": "2026-12-23T13:00:36.976Z",
+      "town": "Ballinacurra",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/652483"
     }
   ],
   "scope": "limerick",
-  "updatedAt": "2026-12-25T22:57:16.561Z"
+  "updatedAt": "2026-12-26T03:02:45.267Z"
 }
