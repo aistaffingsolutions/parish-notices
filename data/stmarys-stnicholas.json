@@ -1,16 +1,6 @@
 {
   "notices": [
     {
-      "id": 652516,
-      "firstname": "MARGARET (PEGGY)",
-      "surname": "SMYTH (SMITH)",
-      "nee": "COLBERT",
-      "createdAt": "2026-12-23T15:54:43.837Z",
-      "town": "Limerick City",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/652516"
-    },
-    {
       "id": 652664,
       "firstname": "Larry",
       "surname": "Hogan",
@@ -29,8 +19,18 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/652861"
+    },
+    {
+      "id": 653152,
+      "firstname": "David",
+      "surname": "HAYES",
+      "nee": "",
+      "createdAt": "2026-12-29T17:34:15.957Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/653152"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2026-12-29T23:40:43.547Z"
+  "updatedAt": "2026-12-30T06:32:02.872Z"
 }
