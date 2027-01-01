@@ -1,36 +1,16 @@
 {
   "notices": [
     {
-      "id": 651538,
-      "firstname": "Dominic",
-      "surname": "GRIFFIN",
+      "id": 653470,
+      "firstname": "Francis",
+      "surname": "BENNIS",
       "nee": "",
-      "createdAt": "2026-12-24T10:42:45.419Z",
-      "town": "Ballinacurra Weston",
+      "createdAt": "2027-01-01T12:29:51.927Z",
+      "town": "Limerick City",
       "county": "Limerick",
-      "url": "https://rip.ie/death-notice/651538"
-    },
-    {
-      "id": 653103,
-      "firstname": "Michael (Mike)",
-      "surname": "Casey",
-      "nee": "",
-      "createdAt": "2026-12-31T02:07:37.111Z",
-      "town": "Kilmallock",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/653103"
-    },
-    {
-      "id": 653199,
-      "firstname": "Patrick (Paddy)",
-      "surname": "O’Neill",
-      "nee": "",
-      "createdAt": "2026-12-30T10:37:41.369Z",
-      "town": "Rosbrien",
-      "county": "Limerick",
-      "url": "https://rip.ie/death-notice/653199"
+      "url": "https://rip.ie/death-notice/653470"
     }
   ],
-  "scope": "limerick",
-  "updatedAt": "2027-01-01T08:22:10.032Z"
+  "scope": "parish",
+  "updatedAt": "2027-01-01T17:26:59.173Z"
 }
