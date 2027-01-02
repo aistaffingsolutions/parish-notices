@@ -9,8 +9,28 @@
       "town": "Limerick City",
       "county": "Limerick",
       "url": "https://rip.ie/death-notice/653470"
+    },
+    {
+      "id": 653556,
+      "firstname": "Harry",
+      "surname": "LE GEAR",
+      "nee": "",
+      "createdAt": "2027-01-02T12:51:39.739Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/653556"
+    },
+    {
+      "id": 653558,
+      "firstname": "FRANK",
+      "surname": "PEARSE",
+      "nee": "",
+      "createdAt": "2027-01-02T13:06:18.343Z",
+      "town": "Limerick City",
+      "county": "Limerick",
+      "url": "https://rip.ie/death-notice/653558"
     }
   ],
   "scope": "parish",
-  "updatedAt": "2027-01-02T06:21:05.044Z"
+  "updatedAt": "2027-01-02T14:29:51.493Z"
 }
